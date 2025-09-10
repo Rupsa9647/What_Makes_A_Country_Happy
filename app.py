@@ -21,7 +21,9 @@ st.set_page_config(
 @st.cache_data
 def load_data():
     # Replace with your actual file path
-    dataset = pd.read_csv(r"D:\What_Makes_A_Country_Happy\data\Cleand_Dataset_World_Happiness.csv")
+    #url = "https://raw.githubusercontent.com/Atanu-Manna2003/What-Makes-a-Country-Happy/main/Data/Cleand_Dataset_World_Happiness.csv"
+    url=  "https://raw.githubusercontent.com/Rupsa9647/What_Makes_A_Country_Happy/main/data/Cleand_Dataset_World_Happiness.csv"
+    dataset = pd.read_csv(url)
     return dataset
 
 dataset = load_data()
